@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Manipulation</title>
+</head>
+<body>
+    <h1 id="demo1">Dom manipulation</h1>
+    <h2 id="demo2">The getElementById() Method</h2>
+    <p id="demo"></p>
+    <div>
+        <p>
+            The document object is the root node of the HTML document.
+            <br>It is a property of the window object.
+            <br>It is accessed with - window.document or just document
+            <br><br>
+            The getElementById() method returns an element with a specified value.
+            <br>This method returns null if the element does not exist.
+            <br>This method is one of the most common methods in the HTML DOM.
+            <br>It is used almost every time you want to read or edit an HTML element.
+        </p>
+    </div>
+    <script>
+        document.getElementById("demo").innerHTML = "Hello Gammastack!";
+
+        const myElement1 = document.getElementById("demo1");
+        myElement1.style.color = "red";
+
+        document.getElementById("demo2").style.color = "green";
+    </script>
+</body>
+</html>
