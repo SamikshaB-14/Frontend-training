@@ -1,0 +1,28 @@
+.navbar {
+    background-color: black;
+    padding: 12px 24px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list li {
+    color: greenyellow;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.nav-list li:hover {
+    color: white;
+}

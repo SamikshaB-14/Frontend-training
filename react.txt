@@ -1,0 +1,37 @@
+ReactJS is a component-based JavaScript library used to build dynamic and interactive user interfaces. It 
+simplifies the creation of single-page applications (SPAs) with a focus on performance and maintainability.
+
+1. It is developed and maintained by Facebook.
+2. The latest version of React is React 19.
+3. Uses a virtual DOM for faster updates.
+4. Supports a declarative approach to designing UI components.
+5. Ensures better application control with one-way data binding5
+
+Working - React operates by creating an in-memory virtual DOM rather than directly manipulating the browser’s 
+DOM. It performs necessary manipulations within this virtual representation before applying changes to the 
+actual browser DOM.
+
+React is one of the most demanding JavaScript libraries because it is equipped with a ton of features which 
+makes it faster and production-ready.
+1. React uses a Virtual DOM to optimize UI rendering. Instead of updating the entire real DOM directly, React:
+Creates a lightweight copy of the DOM (Virtual DOM).
+Compares it with the previous version to detect changes (diffing).
+Updates only the changed parts in the actual DOM (reconciliation), improving performance.
+
+2. React follows a component-based approach, where the UI is broken down into reusable components.
+
+3. React usesJSX, a syntax extension that allows developers to write HTML inside JavaScript. It make code more
+readable, expressive and easier to understand & debug.
+
+4. React uses one-way data binding, meaning data flows in a single direction from parent components to child 
+components via props.
+
+5. React manages component state efficiently using the useState hook (for functional components) or this.state
+(for class components).
+
+To work with React - 
+React Router is the most popular routing library for React and can be paired with Vite to create a full-stack 
+React framework. It emphasizes standard Web APIs and has several ready to deploy templates for various 
+JavaScript runtimes and platforms.
+ - npx create-react-router@latest
+
