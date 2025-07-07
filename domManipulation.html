@@ -9,7 +9,7 @@
     <h1 id="demo1">Dom manipulation</h1>
     <h2 id="demo2">The getElementById() Method</h2>
     <p id="demo"></p>
-    <div>
+    <div id="domId1">
         <p>
             The document object is the root node of the HTML document.
             <br>It is a property of the window object.
@@ -21,13 +21,15 @@
             <br>It is used almost every time you want to read or edit an HTML element.
         </p>
     </div>
-    <script>
-        document.getElementById("demo").innerHTML = "Hello Gammastack!";
+    <div class="box">
+        Box 1
+    </div>
+    
+    <div class="box">
+        Box 2
+    </div>
 
-        const myElement1 = document.getElementById("demo1");
-        myElement1.style.color = "red";
-
-        document.getElementById("demo2").style.color = "green";
-    </script>
+    <div class="container"><span>Using query selector</span></div>
+    <script src="domManipulation.js"></script>
 </body>
 </html>

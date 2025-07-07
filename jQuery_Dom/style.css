@@ -1,0 +1,19 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  padding: 40px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.highlight {
+  color: white;
+  background-color: crimson;
+  padding: 10px;
+  border-radius: 5px;
+}
+    
