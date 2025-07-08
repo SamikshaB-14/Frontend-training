@@ -2,7 +2,6 @@ In React, files that contain JSX (JavaScript XML) typically use the .jsx file ex
 
 JSX stands for JavaScript XML.It allows us to write HTML in React.
 JSX makes it easier to write and add HTML in React.
-.jsx stands for JavaScript XML.
 
 Coding JSX
 JSX allows us to write HTML elements in JavaScript and place them in the DOM without any createElement()

@@ -33,5 +33,25 @@ To work with React -
 React Router is the most popular routing library for React and can be paired with Vite to create a full-stack 
 React framework. It emphasizes standard Web APIs and has several ready to deploy templates for various 
 JavaScript runtimes and platforms.
- - npx create-react-router@latest
 
+1. npx create-react-app name-of-react-app, command to execute is npm start
+2. npm create vite@latest name-of-react-app --template react, select React and js and to execute it's npm run dev.
+
+
+Use Create React App if:
+
+You prefer a zero-configuration setup and want to get started quickly.
+You value official support and a mature ecosystem.
+You don’t have specific performance requirements or need extensive customizations.
+
+Use Vite if:
+Vite supports HMR.
+Speed and performance are critical for your project.
+You want a flexible configuration system to cater to specific project needs.
+You’re working with multiple frontend frameworks, not just React.
+You’re interested in experimenting with cutting-edge development tools.
+Conclusion
+
+Both Create React App and Vite are excellent tools, and the choice between them ultimately depends on your 
+project requirements and personal preferences. Create React App provides a straightforward and reliable setup, 
+while Vite offers a highly performant and flexible development experience.
