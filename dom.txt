@@ -1,0 +1,62 @@
+DOM (Document Object Model) manipulation refers to the process of dynamically changing the structure, content,
+or style of a web page using programming. This includes tasks like updating text, changing attributes, 
+adding/removing elements, or modifying CSS styles.
+
+DOM Manipulation in jQuery:
+jQuery is a JavaScript library that simplifies HTML DOM manipulation, event handling, animation, and Ajax.
+It directly manipulates the actual DOM elements in real-time.
+Example:
+    $('#title').text('Hello World');
+    $('#content').append('<p>New paragraph</p>');
+
+DOM Manipulation in React:
+React uses a Virtual DOM, a lightweight in-memory representation of the real DOM.
+React updates the Virtual DOM first, then calculates the minimal set of changes needed, and finally updates 
+the real DOM efficiently.
+Example:
+    function App() {
+      const [text, setText] = React.useState("Hello");
+      return <h1>{text}</h1>;
+    }
+
+1. Approach
+React DOM - React uses a Virtual DOM. When a change occurs, React updates the Virtual DOM first, compares 
+it with the previous version using a process called "diffing", and then applies only the minimal necessary 
+changes to the real DOM.
+jQuery DOM - jQuery directly manipulates the real DOM. 
+
+2. Performance
+React DOM - By batching updates and minimizing real DOM changes, React avoids unnecessary reflows and repaints in
+the browser.
+jQuery DOM - Since jQuery manipulates the DOM directly, frequent or complex updates (like loops that append 
+many elements) can lead to performance bottlenecks. Each change can trigger re-rendering or re-calculating 
+styles, which slows down the app.
+
+3. Code Structure
+React DOM - Instead of describing how to update the DOM, you describe what the UI should look like based on 
+the current state. Components are modular, and logic is often encapsulated in reusable functions or hooks.
+jQuery DOM - jQuery uses an imperative approach. You write code that manually tells the browser what to do 
+step-by-step, which will make it hard.
+
+4. Maintainability
+React DOM - React applications are typically easier to maintain in the long run.
+jQuery DOM - DOM manipulation, event handling, and business logic are often tightly coupled, making the 
+codebase harder to debug, test, or extend without introducing regressions.
+
+5. State Management
+React DOM - React includes built-in tools for managing UI state (like useState, useReducer). Components
+ automatically re-render when state changes, ensuring UI and data are always in sync.
+jQuery DOM - jQuery does not have built-in state management. You need to manually manage state using 
+variables and ensure the DOM reflects the current data, which increases the chance of inconsistencies and bugs.
+
+6. Reusability
+React DOM - React’s component-based architecture encourages reusability. A component can be reused with 
+different props or internal state, improving productivity and consistency across the app.
+jQuery DOM - Reusability depends on how modular your JavaScript functions are, and there's no inherent
+system for managing reusable UI pieces.
+
+7. Ecosystem and Tooling
+React DOM - React has a rich ecosystem, including routing (React Router), state management (Redux, Zustand),
+testing (Jest, React Testing Library), and development tools like React DevTools.
+jQuery DOM - jQuery has a more limited ecosystem, and it is mostly used for small tasks or legacy projects
+today. There are fewer modern development tools built around it.
