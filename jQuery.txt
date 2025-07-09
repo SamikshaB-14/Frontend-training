@@ -1,0 +1,41 @@
+jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document 
+traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use
+API that works across a multitude of browsers. With a combination of versatility and extensibility, 
+jQuery has changed the way that millions of people write JavaScript.
+It is write less do more, js library.
+
+Feartures of jQuery-
+1. Selector - use the jQuery selectors to select an html element and manipulate it.
+2. Animation - Animate a div or any other element with jQuery.
+3. Css manipuation - Manipulate an element and apply css styles to it with jQuery.
+4. jQuery Ajax - jQuery has a rich set of Ajax methods for developing mordern web application.
+5. Event Methods - Call event methods with jQuery. Events are the users actions, a web page can respond to,
+such as page load, mouse click, keystroke, etc.
+6. jQuery Traversing - jQuery provides DOM traversal methods to locate descendent elements,
+find sibling elements, etc.
+7. Plugins - jQuery has many plugins such as for creating split pages, create slideshow, progressbar, etc.
+With that you can also create your own custom plugins.
+
+We can set environment for jQuery using - 
+Method 1 - Download jQuery from the official website jquery.com.
+Method 2 - Directly use CDN i.e. Content deleivery network(faster). mean you just need to add the link of
+jquery, present on another server.
+
+jQuery selector is used to select an HTML element and manipulate it. Selector starts with a dollar 
+and parentheses.
+like - $()
+
+An element can have an id, class, attribute, name, values, etc. With jQuery, you can easily select 
+element or elements based on their id, class, etc.
+
+The following are the types of selectors in jQuery
+1. jQuery element selector
+2. jQuery #id selector
+3. jQuery .class selector
+
+1. jQuery element selector - The jQuery element selector is used to select all the elements. The 
+elements such as p, and div are selected based on the name of the elements
+
+The name of the elements i.e. the tag name for the element selector goes as a parameter.
+$("div")
+

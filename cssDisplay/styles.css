@@ -1,0 +1,18 @@
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: skyblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: dodgerblue;
+}
+
+#output {
+  color: green;
+  font-size: 18px;
+  margin-top: 20px;
+}

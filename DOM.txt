@@ -1,0 +1,71 @@
+DOM ---
+The DOM is a W3C (World Wide Web Consortium) standard.
+
+The W3C Document Object Model (DOM) is a platform and language-neutral interface that allows programs and 
+scripts to dynamically access and update the content, structure, and style of a document.
+
+The W3C DOM standard is separated into 3 different parts:
+
+Core DOM - standard model for all document types
+XML DOM - standard model for XML documents
+HTML DOM - standard model for HTML documents
+
+HTML-DOM --- 
+The HTML DOM is a standard object model and programming interface for HTML mean, it's a is a standard for how 
+to get, change, add, or delete HTML elements. It defines:
+
+1. The HTML elements as objects
+2. The properties of all HTML elements
+3. The methods to access all HTML elements
+4. The events for all HTML elements
+
+The HTML DOM can be accessed with JavaScript (and with other programming languages).In the DOM, all HTML 
+elements are defined as objects.The programming interface is the properties and methods of each object.
+A property is a value that you can get or set (like changing the content of an HTML element).
+A method is an action you can do (like add or deleting an HTML element).
+
+The document object represents your web page. If you want to access any element in an HTML page, you always 
+start with accessing the document object.
+
+The DOM tree (Document Object Model tree) is a hierarchical representation of an HTML (or XML) document. It 
+models the document as a tree of nodes, where each node represents part of the document — such as an element, 
+attribute, or text content.
+
+Document: The root of the DOM tree.
+Element Nodes: Represent HTML elements (e.g., <div>, <p>, <a>, etc.).
+Text Nodes: Contain the actual text inside elements.
+Attribute Nodes: Represent element attributes (like class, id).
+Hierarchy: Nodes have parent, child, and sibling relationships.
+
+E.g ---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Sample</title>
+  </head>
+  <body>
+    <h1>Hello</h1>
+    <p>World</p>
+  </body>
+</html>
+
+
+Document
+└── html
+    ├── head
+    │   └── title
+    │       └── "Sample"
+    └── body
+        ├── h1
+        │   └── "Hello"
+        └── p
+            └── "World"
+
+
+We can use it like - 
+
+const heading = document.querySelector('h1');
+heading.textContent = 'Hi!';
+
+This changes the text node inside the <h1> element.
