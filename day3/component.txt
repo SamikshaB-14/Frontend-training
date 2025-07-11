@@ -1,0 +1,19 @@
+A component in React is a reusable, independent block of code that represents part of the UI.
+React app has a tree of components, where each component can contain other components
+There are two main types:
+
+Functional Component - Regular JavaScript function that returns JSX (most common in modern React)
+ex- const Welcome = () => {
+  return <h1>Hello!</h1>;
+};
+
+Class Component - ES6 class that extends React.Component, uses render() method
+ex - class Welcome extends React.Component {
+  render() {
+    return <h1>Hello!</h1>;
+  }
+}
+
+
+Parent component holds the state and logic.
+Child component receives props (data/functions) from the parent and displays UI or triggers updates
