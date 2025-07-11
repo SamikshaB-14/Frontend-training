@@ -1,0 +1,28 @@
+React Developer Tools, also known as React Tools, is a browsers extension simplifies the process of debugging 
+and optimizing React code. With the React Devtools extension, developers can easily inspect and manipulate the 
+state and props of components, analyze component hierarchies, and track component updates in real-time. It 
+shows developers a visual depiction of the component hierarchy, properties, and state of each component in 
+the application.
+
+Why to use ?
+
+1. Effortless debugging - This allows us to 
+a. Inspect component hierarchy
+b. Modify props and state
+c. Real-time component updates(Tracks update)
+
+2. Optimize Performance - This allows us to 
+a. Performance analysis tools
+b. Identification of inefficiencies
+
+3. Simplified Components Testing
+a. Inspect individual components 
+b. Modify props in real-time
+
+4. Ease of Product Adoption
+a. Analyze component usage
+b. Communicate effectively
+
+5. Cross-Browser compatibility 
+
+ref - https://www.zipy.ai/blog/react-devtool-extension
