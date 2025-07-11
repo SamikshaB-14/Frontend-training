@@ -1,0 +1,8 @@
+/* Scoped class: styles only affect this component */
+.moduleBox {
+  background-color: skyblue;
+  padding: 15px;
+  color: navy;
+  margin: 10px 0;
+  border-radius: 6px;
+}

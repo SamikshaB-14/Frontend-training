@@ -1,0 +1,39 @@
+1. constructor(props)
+WHEN: Before anything else
+WHY: To initialize state and bind methods
+USE: Set initial state, bind functions
+
+2. componentWillMount() - it is DEPRECATED
+WHEN: Before first render
+WHY: Used to do last-minute changes
+USE: Avoid now. Use constructor/componentDidMount
+
+3. render()
+WHEN: Always during mount and updates
+WHY: Show UI to user
+USE: Return JSX only. No side effects
+
+4. componentDidMount()
+WHEN: After first render
+WHY: Safe place for side effects
+USE: Fetch API, start timers, access DOM
+
+5. componentWillReceiveProps(nextProps) - it is DEPRECATED
+WHEN: When props change
+WHY: Compare old/new props
+USE: Use getDerivedStateFromProps instead
+
+6. shouldComponentUpdate(nextProps, nextState)
+WHEN: Before every re-render
+WHY: Decide to re-render or not
+USE: Boost performance
+
+7. componentWillUpdate() - it is DEPRECATED
+WHEN: Before re-render
+WHY: Used to prepare for update
+USE: Use getSnapshotBeforeUpdate instead
+
+8. componentDidUpdate()
+WHEN: After re-render
+WHY: Handle post-update side effects
+USE: DOM updates, network calls after change

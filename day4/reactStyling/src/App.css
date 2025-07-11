@@ -1,0 +1,15 @@
+/* Global style for the entire app container */
+.app {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+/* Reusable box class for components */
+.box {
+  background-color: lavender;
+  color: navy;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}

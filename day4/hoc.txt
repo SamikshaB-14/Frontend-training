@@ -1,0 +1,14 @@
+Higher-order components (HOC) are an advanced technique in React, used for reusing component logic.
+this function takes the original component and returns the new enhanced component.
+It doesn’t modify the input component directly. Instead, they return a new component with enhanced behavior.
+They allow you to reuse component logic across multiple components without duplicating it.
+They are pure functions that accept a component and return a new component.
+
+Syntax:
+const EnhancedComponent = higherOrderComponent(OriginalComponent);
+
+In this syntax:
+
+higherOrderComponent is a function that takes an existing component (OriginalComponent) as an argument.
+It returns a new component (EnhancedComponent) with additional functionality or behavior.
+The EnhancedComponent behaves like the original component but with enhanced features provided by the HOC.
