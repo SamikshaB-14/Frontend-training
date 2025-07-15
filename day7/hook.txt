@@ -1,0 +1,34 @@
+Hooks were introduced in React 16.8 to address several key issues and enhance the functionality of 
+functional components. 
+
+A React Hook is a special function in React that lets developers use state and other React features 
+without writing a class. It makes code simpler and easier to manage by allowing functionality to be 
+added directly within components.
+
+React Hooks makes the code easier to read and write. It simplifies state management, enhances 
+performance, and helps reuse logic across multiple components, making behavior consistent and easy to 
+predict.
+
+A React Hook is a special function that allows you to “hook into” React features and lifecycle methods 
+within functional components. Hooks enable you to use state, manage side effects, access context, and 
+perform other tasks that were previously only possible with class components
+
+1. useState - useState allows functional components to have state variables.
+
+2. useEffect - useEffect performs side effects in functional components, such as data fetching, 
+subscriptions, or manually changing the DOM.
+
+3. useContext - useContext allows functional components to subscribe to context changes.
+ 
+4. useReducer - useReducer manages state with a reducer, an alternative to useState for more complex state 
+logic.
+
+5. useMemo - useMemo optimizes performance by memoizing a calculated value, preventing expensive 
+recalculations on every render.
+
+6. useRef - useRef provides a way to access and persist a mutable value across renders, often used to 
+directly interact with DOM elements.
+
+7. useCallback - This hook memoizes a function, ensuring that the same instance is used across renders 
+unless its dependencies change, which helps optimize performance by preventing unnecessary re-renders 
+or re-executions of effects.

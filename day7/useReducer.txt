@@ -1,0 +1,12 @@
+Syntax - const [state, dispatch] = useReducer(reducer, initialState);
+
+It returns an array containing the current state and dispatch functions.
+
+dispatch function is used to send actions to the reducer, which in turn updaes the state based on the action's 
+type 
+and any associated data(payload).
+
+Reducer Function - A function that takes the current state and an action as arguments, and return sa new state.
+
+Initial State - the Initial state value. (The initial state can be a simple value, an object, or even derived 
+from a function if the initiallization is complex)
