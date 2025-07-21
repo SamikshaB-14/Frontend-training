@@ -1,0 +1,50 @@
+Redux -
+In small apps, you can manage data using React's state.But as the app grows, it becomes tricky to pass 
+data between many components.
+
+Redux solves this problem by creating a centralized store that holds all the data. This store can be 
+accessed and updated by any part of the app.
+
+Redux is a tool that helps manage data(also known as "state") in large React apps.
+It allows us to keep all our app's data in a single place, known as the Redux store.
+making it easy to share and update data across different parts of the app.
+
+context API + useReducer = Redux
+
+The React Context API is a feature that allows components to share data (like state or other information) 
+without passing props down through every level of the component tree. 
+
+React is a library used to build user interfaces
+Redux is a library for managing state in a predictable way in js applications.
+React-redux is a library that provides bindings to use React and redux together in an application to manage 
+state of the project. 
+
+Working - 
+1. Store - This is where Redux keeps all your data. It is like a big box where all your application's 
+data is kept safe. Everything you do with redux -- whether adding, removing, or updating data -- goes 
+through this store.
+ex - 
+{
+    type: "counter/add",
+    payload: {
+        incrementBy: 10,
+    }
+}
+2. Actions - This is an object, which tell the redux what to do(like adding a task). 
+3. Reducer - how to do, It actually change the data in the store based on the actions.
+
+Redux Advantages
+1. Centralized State Management - Redux stores you app's state in one place, making it easier to 
+manage and access data across components.
+2. Global Access - Any component can access and update the state without passing props down.
+3. Predictable Updates - State changes are controlled and predictable using reducers.
+4. DevTools - Powerful tools for debugging, inspecting state, and replaying actions.
+5. Async support - Middleware like Thunk or Sage handles async tasks, keeping the code clean
+
+
+Connect Function 
+1. Connect() Function connets react component to a redux store
+2. It provides its connected component with the pieces of the data it needs from the store, and the 
+functions it can use to dispatch actions to the store,
+3. It does not modify the component class passed to it, instead it returns a new connected component class 
+that wraps the componentyou passed in.
