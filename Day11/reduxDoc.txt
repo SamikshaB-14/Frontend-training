@@ -1,0 +1,44 @@
+Redux revolves around fundamental concepts: a single immutable state container, actions, and 
+reducers. The state is housed in a store, and actions describe changes to that state. Reducers handle 
+these actions, updating the state accordingly.
+
+In a React-Redux application, the connect() function serves as the bridge between the Redux store and 
+React components, enabling the components to access state and dispatch actions.
+
+mapStateToProps() plays a pivotal role in connecting a React component to specific slices of the Redux 
+store's state. It takes the entire state as an argument and returns an object. Each key-value pair in 
+this object represents a prop-value pair for the connected component.
+
+ex - const mapStateToProps = (state) => {
+  return {
+    user: state.user,
+    todos: state.todos,
+  };
+};
+the connected component gains access to this.props.user and this.props.todos, allowing it to utilize the user 
+and todos slices of the Redux state.
+
+Use Cases:
+Selecting specific parts of the state for a component to consume.
+Ensuring that the component re-renders only when the relevant parts of the state change.
+
+mapStateToProps() connects components to the state, mapDispatchToProps() empowers components to 
+dispatch actions to modify that state. This function also takes the entire state as an argument, but it
+returns an object with functions that dispatch actions.
+
+ex - import { addTodo, removeTodo } from '../actions/todoActions';
+
+const mapDispatchToProps = (dispatch) => {
+  return {
+    addTodo: (text) => dispatch(addTodo(text)),
+    removeTodo: (id) => dispatch(removeTodo(id)),
+  };
+};
+
+the connected component gains access to this.props.addTodo and this.props.removeTodo, allowing it to 
+dispatch the addTodo and removeTodo actions, respectively.
+
+Use Cases:
+Providing components with the ability to modify the state by dispatching actions.
+Encapsulating dispatch logic within the component, keeping actions separate from the component's 
+implementation.
