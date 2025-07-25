@@ -1,0 +1,29 @@
+Lazy loading is a strategy to identify resources as non-blocking (non-critical) and load these only when 
+needed. It's a way to shorten the length of the critical rendering path, which translates into reduced page 
+load times.
+
+Lazy loading can occur on different moments in the application, but it typically happens on some user 
+interactions such as scrolling and navigation.
+
+Lazy loading can be applied to multiple resources and through multiple strategies.
+
+Code splitting
+JavaScript, CSS and HTML can be split into smaller chunks. This enables sending the minimal code required 
+to provide value upfront, improving page-load times. The rest can be loaded on demand.
+Entry point splitting: separates code by entry point(s) in the app
+Dynamic splitting: separates code where dynamic import() expressions are used
+
+Script type module
+Any script tag with type="module" is treated as a JavaScript module and is deferred by default.
+
+CSS
+By default, CSS is treated as a render blocking resource, so the browser won't render any processed content 
+until the CSSOM is constructed. CSS must be thin, delivered as quickly as possible, and the usage media types 
+and queries are advised to unblock rendering.
+
+Fonts
+By default, font requests are delayed until the render tree is constructed, which can result in delayed text 
+rendering.
+
+It is possible to override the default behavior and preload web font resources using <link rel="preload">, 
+the CSS font-display descriptor, and the Font Loading API.

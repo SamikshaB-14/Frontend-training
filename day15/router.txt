@@ -1,0 +1,33 @@
+React router (SPA)
+SPA - single page application 
+React Router, a popular library in the React ecosystem, simplifies the process of handling navigation and routing.
+
+React Router allows us to create dynamic SPAs with multiple “pages” that can be navigated without a full page 
+reload. This is achieved through the manipulation of the URL without causing the browser to request an entire 
+new HTML page.
+
+SPAs, on the other hand, load the initial HTML, CSS, and JavaScript and then dynamically update the content 
+without requiring a full page refresh. When a user navigates to a particular route, only the component 
+associated with that route is rendered, reducing the need to load unnecessary content. This dynamic content 
+loading not only improves performance but also enhances user engagement, and creates a seamless experience. 
+React Router is often used in combination with React, but it can also be integrated into other JavaScript 
+frameworks.
+
+npm install react-router-dom
+
+createBrowserRouter is a function that takes in an array of route objects that we will define when we declare 
+our route constant. We then render our route in the ReactDOM using the RouterProvider built-in component. 
+
+BrowserRouter 
+It uses the HTML5 History API (pushState, popState) to keep your UI in sync with the URL.
+It wraps your entire app to enable routing.
+Must be used once at the top level (usually in main.jsx or index.js).
+
+Routes
+It’s a container for all your <Route /> components.
+It tells React Router which route components to check and match based on the current URL.
+
+Route
+Matches a path with the browser URL
+If it matches, it renders the element (component).
+Used inside <Routes> only.
