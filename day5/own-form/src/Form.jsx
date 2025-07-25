@@ -5,9 +5,9 @@ function Form() {
   const [lastName, setLastName] = useState("");
   const [email, setEmail] = useState("");
   const [contact, setContact] = useState("");
-  const [gender, setGender] = useState("male");
+  const [gender, setGender] = useState("");
   const [subjects, setSubjects] = useState({
-    english: true,
+    english: false,
     maths: false,
     physics: false,
   });
