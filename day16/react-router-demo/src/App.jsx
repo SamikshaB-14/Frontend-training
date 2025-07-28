@@ -3,7 +3,7 @@ import { Routes, Route, Link } from "react-router-dom"; // Importing routing com
 import Home from "./components/Home";       // Importing the Home page component
 import "./App.css";                         // Importing the CSS for styling
 // import ErrorBoundary from "./components/ErrorBoundary";
-import Profile from "./components/profile";
+import Profile from "./components/Profile";
 
 // Lazy load components
 const Login = lazy(() => import("./components/Login"));
