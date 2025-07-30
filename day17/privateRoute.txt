@@ -1,0 +1,37 @@
+In React, private routes are used to control access to certain parts of an application. Typically, you want 
+to restrict access to certain routes or components based on whether a user is authenticated or has certain 
+permissions. 
+
+Create a PrivateRoute component that handles the logic for rendering private routes.
+
+import { Navigate } from "react-router-dom";
+const PrivateRoute = ({ Component }) => {
+const [isAuthenticated, setIsAuthenticated] = useState(false);
+ // Your authentication logic goes here...
+  return isAuthenticated ? <Component /> : <Navigate to="/login" />;
+};
+export default PrivateRoute;
+
+This component takes the component prop along with other props. It checks whether the user is authenticated. 
+If authenticated, it renders the provided component; otherwise, it redirects to the login page.
+
+a private route is used for the /user route. It checks the isAuthenticated state to decide whether to render 
+the user component or redirect to the login page.
+the isAuthenticated state needs to be managed based on your authentication logic, whether it's 
+through a backend API, tokens, or other authentication mechanisms.
+
+in App.jsx
+import PrivateRoute from "./components/auth/PrivateRoute";
+....
+const router = createBrowserRouter(
+  createRoutesFromElements(
+    <Route path="/" element={<App />}>
+      <Route path="/" element={<Home />} />
+      {/* Private route implementation  */}
+      <Route path="user" element={<PrivateRoute Component={User} />} />
+      <Route path="*" element={<PageNotFound />} />
+    </Route>
+  )
+);
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
