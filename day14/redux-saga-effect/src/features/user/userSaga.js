@@ -22,7 +22,7 @@ function* fetchUsersWorker() {
 
     // select effect to get state after update
     const state = yield select((state) => state.user);
-    console.log('✅ Current user state:', state);
+    console.log('Current user state:', state);
   } catch (error) {
     yield put(fetchUsersFailure(error.message));
   }
