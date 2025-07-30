@@ -14,7 +14,7 @@ function fetchUsersApi() {
 // Worker saga
 function* fetchUsersWorker() {
   try {
-    console.log('⏳ Saga started');
+    console.log('Saga started');
     yield delay(1000); // simulate loading
 
     const response = yield call(fetchUsersApi); // call effect
