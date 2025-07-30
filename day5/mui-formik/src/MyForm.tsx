@@ -2,7 +2,6 @@ import * as React from "react";
 import {
   Typography,
   Button,
-  LinearProgress,
   FormControlLabel,
   Radio,
   Checkbox,
@@ -224,7 +223,7 @@ export default function MyForm() {
             margin="normal"
           />
 
-          {isSubmitting && <LinearProgress style={{ marginTop: 16 }} />}
+          {isSubmitting}
 
           <Button
             variant="outlined"
